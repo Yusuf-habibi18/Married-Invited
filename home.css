@@ -1,0 +1,51 @@
+/* Custom Fonts Mapping */
+.font-serif-elegant { 
+    font-family: 'Cinzel', serif; 
+}
+
+.font-sans-clean { 
+    font-family: 'Montserrat', sans-serif; 
+}
+
+.font-cursive { 
+    font-family: 'Sacramento', cursive; 
+}
+
+/* Premium Gold Gradient Custom Palette */
+.btn-gold {
+    background: linear-gradient(135deg, #dfba6b 0%, #b28d46 100%);
+}
+
+/* Hero Section Background Optimization */
+.hero-section {
+    background-image: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.5)), url('https://images.unsplash.com/photo-1519741497674-611481863552?q=80&w=1920');
+    background-size: relative;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+/* Custom Fonts */
+.font-serif-elegant { font-family: 'Cinzel', serif; }
+.font-sans-clean { font-family: 'Montserrat', sans-serif; }
+.font-cursive { font-family: 'Sacramento', cursive; }
+
+.btn-gold {
+    background: linear-gradient(135deg, #dfba6b 0%, #b28d46 100%);
+}
+
+/* Custom Fonts */
+.font-serif-elegant { font-family: 'Cinzel', serif; }
+.font-sans-clean { font-family: 'Montserrat', sans-serif; }
+.font-cursive { font-family: 'Sacramento', cursive; }
+
+.btn-gold {
+    background: linear-gradient(135deg, #dfba6b 0%, #b28d46 100%);
+}
+
+/* Kunci utama layout background belah dua seperti ss Inveet */
+.hero-section {
+    background-image: url('contoh.jpeg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}

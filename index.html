@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Wedding of Nur Aisyah & Rizky - Undangan Digital</title>
+    <link href="home.css" rel="stylesheet">
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Montserrat:wght@300;400;500;600&family=Sacramento&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-[#faf8f5] text-[#333333] font-sans-clean antialiased overflow-x-hidden pb-16 md:pb-0">
+
+    <canvas id="sparkleCanvas" class="fixed inset-0 pointer-events-none z-40"></canvas>
+
+    <audio id="weddingMusic" loop>
+        <source src="music.mp3" type="audio/mpeg">
+    </audio>
+
+    <button id="musicToggle" class="fixed bottom-20 right-6 z-50 bg-[#b28d46] text-white p-4 rounded-full shadow-xl hover:scale-110 transition-transform duration-300 focus:outline-none">
+        <i id="musicIcon" class="fas fa-music"></i>
+    </button>
+
+    <section id="home" class="hero-section relative min-h-screen flex flex-col items-center justify-center text-center px-4">
+        <div class="absolute inset-0 bg-gradient-to-r from-black/40 via-black/60 to-black/40 z-0"></div>
+
+        <div class="text-white space-y-4 max-w-2xl z-10 p-4">
+            <p class="font-serif-elegant tracking-[0.2em] text-sm uppercase md:text-base text-gray-200 drop-shadow">Undangan Pernikahan</p>
+            <h1 class="font-cursive text-5xl md:text-7xl my-4 text-white drop-shadow-lg font-light">Nur Aisyah & Rizky</h1>
+            
+            <div class="font-sans-clean text-xs md:text-sm text-gray-300 italic leading-relaxed max-w-md mx-auto border-t border-b border-white/20 py-4 my-2 min-h-[140px] md:min-h-[120px] flex flex-col justify-center items-center">
+                <p id="philosophical-quote">
+                    </p>
+                <span id="quote-reference" class="block text-[#dfba6b] mt-2 font-serif-elegant not-italic tracking-wider text-xs">
+                    </span>
+            </div>
+            
+            <p class="font-sans-clean tracking-widest text-[10px] md:text-xs uppercase bg-white/20 backdrop-blur-sm inline-block px-4 py-1.5 rounded-full mt-4">Save The Date</p>
+        </div>
+
+        <div class="absolute bottom-16 text-white/50 animate-bounce text-xs tracking-widest font-serif-elegant z-10 invisible md:visible">
+            <p>SCROLL DOWN</p>
+            <i class="fas fa-chevron-down mt-1"></i>
+        </div>
+    </section>
+
+    <section id="couple" class="py-20 px-4 max-w-6xl mx-auto text-center">
+        <h2 class="font-serif-elegant text-3xl md:text-4xl text-[#b28d46] mb-2">Mempelai Berbahagia</h2>
+        <p class="text-sm text-gray-500 max-w-md mx-auto mb-16 font-serif-elegant tracking-widest">Maha Suci Allah yang telah menciptakan makhluk-Nya berpasang-pasangan.</p>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-16 items-center">
+            <div class="space-y-6 flex flex-col items-center">
+                <div class="w-48 h-48 rounded-full overflow-hidden border-4 border-[#dfba6b] shadow-lg transition-transform duration-500 hover:scale-105">
+                    <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?q=80&w=400" alt="Foto Mempelai Wanita" class="w-full h-full object-cover">
+                </div>
+                <div>
+                    <h3 class="font-cursive text-4xl text-[#b28d46] mb-2">[Nama Panjang Mempelai Wanita]</h3>
+                    <p class="text-sm font-semibold text-gray-600 mb-4">Anak ke-.. dari .. bersaudara</p>
+                    <div class="text-sm text-gray-500 space-y-1">
+                        <p>Putri Tercinta dari:</p>
+                        <p class="font-medium text-gray-800">Ayah: [Nama Ayah Wanita]</p>
+                        <p class="font-medium text-gray-800">Ibu: [Nama Ibu Wanita]</p>
+                    </div>
+                </div>
+                <a href="#" class="inline-flex items-center text-sm text-[#b28d46] hover:text-[#dfba6b]">
+                    <i class="fab fa-instagram mr-2"></i> @[Instagram_Wanita]
+                </a>
+            </div>
+
+            <div class="space-y-6 flex flex-col items-center">
+                <div class="w-48 h-48 rounded-full overflow-hidden border-4 border-[#dfba6b] shadow-lg transition-transform duration-500 hover:scale-105">
+                    <img src="https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?q=80&w=400" alt="Foto Mempelai Pria" class="w-full h-full object-cover">
+                </div>
+                <div>
+                    <h3 class="font-cursive text-4xl text-[#b28d46] mb-2">[Nama Panjang Mempelai Pria]</h3>
+                    <p class="text-sm font-semibold text-gray-600 mb-4">Anak ke-.. dari .. bersaudara</p>
+                    <div class="text-sm text-gray-500 space-y-1">
+                        <p>Putra Tercinta dari:</p>
+                        <p class="font-medium text-gray-800">Ayah: [Nama Ayah Pria]</p>
+                        <p class="font-medium text-gray-800">Ibu: [Nama Ibu Pria]</p>
+                    </div>
+                </div>
+                <a href="#" class="inline-flex items-center text-sm text-[#b28d46] hover:text-[#dfba6b]">
+                    <i class="fab fa-instagram mr-2"></i> @[Instagram_Pria]
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section id="event" class="py-20 bg-[#f4f0ea]">
+        <div class="max-w-6xl mx-auto px-4">
+            <h2 class="font-serif-elegant text-3xl md:text-4xl text-center text-[#b28d46] mb-16">Rangkaian Acara</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-white p-8 rounded-2xl shadow-sm border border-gray-100 text-center">
+                    <div class="text-[#b28d46] text-3xl mb-4"><i class="fas fa-heart"></i></div>
+                    <h3 class="font-serif-elegant text-xl font-bold">Akad Nikah I</h3>
+                    <hr class="w-12 border-[#dfba6b] mx-auto my-3">
+                    <p class="text-sm text-gray-600 font-medium">[Hari, Tanggal]</p>
+                    <p class="text-sm text-gray-600 font-medium mb-4">[Jam / Waktu]</p>
+                    <p class="text-xs font-bold text-gray-700">[Nama Tempat]</p>
+                </div>
+                <div class="bg-white p-8 rounded-2xl shadow-sm border border-gray-100 text-center">
+                    <div class="text-[#b28d46] text-3xl mb-4"><i class="fas fa-ring"></i></div>
+                    <h3 class="font-serif-elegant text-xl font-bold">Akad Nikah II</h3>
+                    <hr class="w-12 border-[#dfba6b] mx-auto my-3">
+                    <p class="text-sm text-gray-600 font-medium">[Hari, Tanggal]</p>
+                    <p class="text-sm text-gray-600 font-medium mb-4">[Jam / Waktu]</p>
+                    <p class="text-xs font-bold text-gray-700">[Nama Tempat]</p>
+                </div>
+                <div class="bg-white p-8 rounded-2xl shadow-sm border border-gray-100 text-center">
+                    <div class="text-[#b28d46] text-3xl mb-4"><i class="fas fa-champagne-glasses"></i></div>
+                    <h3 class="font-serif-elegant text-xl font-bold">Resepsi</h3>
+                    <hr class="w-12 border-[#dfba6b] mx-auto my-3">
+                    <p class="text-sm text-gray-600 font-medium">[Hari, Tanggal]</p>
+                    <p class="text-sm text-gray-600 font-medium mb-4">[Jam / Waktu]</p>
+                    <p class="text-xs font-bold text-gray-700">[Nama Tempat]</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="gallery" class="py-20 px-4 max-w-6xl mx-auto">
+        <h2 class="font-serif-elegant text-3xl md:text-4xl text-center text-[#b28d46] mb-2">Galeri Prewedding</h2>
+        <p class="text-sm text-gray-500 text-center max-w-md mx-auto mb-12 font-serif-elegant tracking-widest">Kisah dalam Bingkai Foto</p>
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+            <div class="overflow-hidden rounded-lg h-64"><img src="https://images.unsplash.com/photo-1537907690979-ee8e01276184?q=80&w=500" class="w-full h-full object-cover"></div>
+            <div class="overflow-hidden rounded-lg h-64"><img src="https://images.unsplash.com/photo-1594744803329-e58b31de215f?q=80&w=500" class="w-full h-full object-cover"></div>
+            <div class="overflow-hidden rounded-lg h-64"><img src="https://images.unsplash.com/photo-1507679799987-c73779587ccf?q=80&w=500" class="w-full h-full object-cover"></div>
+            <div class="overflow-hidden rounded-lg h-64"><img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?q=80&w=500" class="w-full h-full object-cover"></div>
+        </div>
+    </section>
+
+    <section id="gift" class="py-20 bg-[#f4f0ea] px-4 text-center">
+        <div class="max-w-2xl mx-auto space-y-8">
+            <div>
+                <h2 class="font-serif-elegant text-3xl md:text-4xl text-[#b28d46] mb-2">Wedding Gift</h2>
+                <p class="text-xs text-gray-500 font-serif-elegant tracking-widest">Bagi keluarga dan kerabat yang ingin memberikan tanda kasih</p>
+            </div>
+
+            <div class="space-y-4">
+                <button id="toggleTransferBtn" class="w-full bg-[#b28d46] text-white font-serif-elegant tracking-wider py-4 px-6 rounded-xl shadow flex items-center justify-between focus:outline-none">
+                    <span class="flex items-center gap-3"><i class="fas fa-credit-card"></i> <b>Kirim Hadiah (Transfer Bank)</b></span>
+                    <i id="arrowTransfer" class="fas fa-chevron-down transition-transform"></i>
+                </button>
+                <div id="contentTransfer" class="hidden space-y-4 pt-2">
+                    <div class="bg-white p-6 rounded-xl border space-y-2">
+                        <p class="font-bold text-gray-700">Bank Mandiri</p>
+                        <p class="text-xl font-mono text-[#b28d46] font-bold" id="rekPria">123456789012</p>
+                        <p class="text-xs text-gray-500">a.n. Rizky Patli</p>
+                        <button id="copyPriaBtn" class="bg-gray-100 text-xs px-4 py-1.5 rounded-full mt-2"><i class="far fa-copy"></i> Salin Rekening</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="fixed bottom-0 left-0 right-0 bg-white/80 backdrop-blur-md shadow-[0_-2px_10px_rgba(0,0,0,0.05)] border-t border-gray-100 z-50 flex justify-around items-center py-2 text-gray-500 md:max-w-md md:mx-auto md:rounded-t-2xl md:bottom-2">
+        <a href="#home" class="flex flex-col items-center gap-1 text-[#b28d46]">
+            <i class="fas fa-home text-lg"></i><span class="text-[10px]">Home</span>
+        </a>
+        <a href="#couple" class="flex flex-col items-center gap-1 hover:text-[#b28d46] transition-colors">
+            <i class="fas fa-user-friends text-lg"></i><span class="text-[10px]">Mempelai</span>
+        </a>
+        <a href="#event" class="flex flex-col items-center gap-1 hover:text-[#b28d46] transition-colors">
+            <i class="fas fa-calendar-alt text-lg"></i><span class="text-[10px]">Acara</span>
+        </a>
+        <a href="#gallery" class="flex flex-col items-center gap-1 hover:text-[#b28d46] transition-colors">
+            <i class="fas fa-images text-lg"></i><span class="text-[10px]">Galeri</span>
+        </a>
+        <a href="#gift" class="flex flex-col items-center gap-1 hover:text-[#b28d46] transition-colors">
+            <i class="fas fa-gift text-lg"></i><span class="text-[10px]">Hadiah</span>
+        </a>
+    </div>
+
+    <footer class="py-8 bg-[#333333] text-white/40 text-center text-xs tracking-widest font-serif-elegant mb-16 md:mb-0">
+        <p>&copy; 2026 Ar-Rum Digital Invitation. All Rights Reserved.</p>
+    </footer>
+
+    <script src="home.js"></script>
+</body>
+</html>
